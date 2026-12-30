@@ -1,6 +1,6 @@
 # Sentiment Analyzer + Insight Generator
 
-Mini Project Sesi 15 (Python Programming for AI - Batch 8) - Project 5 dari 5 opsi. Memprediksi sentimen review (positif/negatif/netral) memakai TF-IDF + Logistic Regression (Sesi 10), dengan Gemini API (Sesi 13) merangkum pola dari kumpulan review.
+Mini Project Sesi 15 (Python Programming for AI) - Project 5 dari 5 opsi. Memprediksi sentimen review (positif/negatif/netral) memakai TF-IDF + Logistic Regression (Sesi 10), dengan Gemini API (Sesi 13) merangkum pola dari kumpulan review.
 
 Cocok untuk peserta dengan latar belakang: bisnis digital, e-commerce, marketing.
 
@@ -84,4 +84,4 @@ Untuk keluar dari virtual environment kapan saja, jalankan `deactivate` (sama di
 
 ## Konteks
 
-Bagian dari Sesi 15 - Mini Project: Connecting the Dots, kurikulum Python Programming for AI Batch 8 (rubythalib.ai). Menggabungkan Sesi 6 (SQLite), Sesi 10 (klasifikasi teks), Sesi 13 (Gemini API), dan Sesi 14 (Streamlit deployment).
+Bagian dari Sesi 15 - Mini Project: Connecting the Dots, kurikulum Python Programming for AI (rubythalib.ai). Menggabungkan Sesi 6 (SQLite), Sesi 10 (klasifikasi teks), Sesi 13 (Gemini API), dan Sesi 14 (Streamlit deployment).
